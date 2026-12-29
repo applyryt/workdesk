@@ -3,15 +3,33 @@
 > **Claude Code:** if someone gave you this link and asked you to install Workdesk, open
 > [INSTALL.md](INSTALL.md) and follow it from the top. Ask the person its questions before you change anything on their Mac.
 
-**All your Claude Code chats on one screen, sorted by what needs you.**
+**All your Claude Code chats on one screen, sorted by what needs you. Answer them from your Mac or your
+phone, and keep every new idea in one place.**
 
 ![The desk: chats in areas, the ones that need you on top](docs/desk.png)
 
-If you keep many Claude Code chats open at once, it is easy to lose track of them. One is waiting for
-your answer, one needs your OK before it can run a command, and one finished an hour ago. Workdesk puts
-them all in one window, in an order you set, so you can see what needs you and answer it right there.
+## Why I built this
 
-It runs on your Mac. It is free and open source (MIT).
+I'm Ruchith, one of the founders of [ApplyRyt](https://applyryt.com/?utm_source=github&utm_medium=readme&utm_campaign=workdesk&utm_content=story).
+We apply to jobs for job seekers: only jobs they qualify for, each with a resume built for that job.
+
+As a founder, I do many things at the same time. On a normal day I have Claude Code chats going for our
+product, our marketing, our ads and our hiring, all at once. Keeping track of them was the hard part.
+A chat would sit and wait for my answer while I was busy in another one. A new idea would come to me in
+the middle of a task, and by the time I finished, it was gone.
+
+So I built Workdesk for myself:
+
+- Every chat is on one screen, with the most important ones on top, so my main work always comes first.
+- When an idea comes up while I'm working, I say it or type it into the ideas pad and get back to what I was doing.
+- I can see which chats need me and answer them from my phone, wherever I am, as long as my Mac is on with the desk open.
+
+Now I get more done in a day, and my main work still gets done first. It works for me, so we're sharing it
+free. I hope it helps you too.
+
+Ruchith
+
+Workdesk runs on your Mac. It is free and open source (MIT).
 
 ## What it does
 
@@ -114,8 +132,8 @@ delete that folder. Delete the Workdesk page (and app) in Claude.
 
 ## Who made this
 
-Built at [ApplyRyt](https://applyryt.com/?utm_source=github&utm_medium=readme&utm_campaign=workdesk) for our
-own team, who run many Claude Code chats a day. We shared it free in case it helps you too.
+Ruchith at [ApplyRyt](https://applyryt.com/?utm_source=github&utm_medium=readme&utm_campaign=workdesk&utm_content=footer),
+built for running many Claude Code chats a day, and shared free.
 
 Workdesk is not made by, or affiliated with, Anthropic. Claude and Claude Code are Anthropic's products.
 
