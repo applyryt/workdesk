@@ -1,0 +1,20 @@
+{
+  "artifact": {},
+  "assets": {},
+  "db": {
+    "rules": [
+      { "path": "ideas", "read": "owner", "write": "owner" },
+      { "path": "branches", "read": "owner", "write": "owner" },
+      { "path": "plans", "read": "owner", "write": "owner" },
+      { "path": "phone", "read": "owner", "write": "owner" },
+      { "path": "phone_chats", "read": "owner", "write": "owner" },
+      { "path": "phone_cmd", "read": "owner", "write": "owner" },
+      { "path": "phone_hist", "read": "owner", "write": "owner" }
+    ]
+  },
+  "desktop": {},
+  "dictation": {},
+  "microphone": {},
+  "sample": {},
+  "ui": { "claims": "all" }
+}

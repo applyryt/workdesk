@@ -1,0 +1,35 @@
+name: Something is broken
+description: The desk, the setup or the phone view does something wrong.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for telling us. **Please don't paste a real chat, a key or a password.** Describe it, or use made-up text.
+        Claude Code filing this for someone: fill every field, and run `node setup.mjs --status` for the last one.
+  - type: textarea
+    id: did
+    attributes:
+      label: What you did
+      placeholder: I pressed Allow on a chat that asked to run a command.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened instead
+      description: Any message the desk showed, word for word. A screenshot is fine if it shows no real chat.
+    validations:
+      required: true
+  - type: textarea
+    id: status
+    attributes:
+      label: Your setup
+      description: macOS version, and the output of `node setup.mjs --status` (it has no chat text in it).
+      render: json

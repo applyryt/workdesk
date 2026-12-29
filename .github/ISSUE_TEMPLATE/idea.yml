@@ -1,0 +1,17 @@
+name: An idea
+description: Something Workdesk could do, or do better.
+labels: [idea]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is hard today
+      placeholder: When I have 10 chats open, I can't tell which one finished first.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help
+    validations:
+      required: true

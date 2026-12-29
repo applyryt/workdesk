@@ -1,0 +1,11 @@
+node_modules/
+.DS_Store
+*.log
+*.tmp-*
+# never commit a chat, a desk's notes or settings
+.workdesk/
+.claude/
+*.jsonl
+config.json
+setup.json
+settings.json

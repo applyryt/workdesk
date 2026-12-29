@@ -1,0 +1,20 @@
+{
+  "name": "workdesk",
+  "version": "1.0.0",
+  "private": true,
+  "description": "All your Claude Code chats on one screen, sorted by what needs you.",
+  "type": "module",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/applyryt/workdesk.git" },
+  "engines": { "node": ">=18" },
+  "os": ["darwin"],
+  "scripts": {
+    "setup": "node setup.mjs",
+    "stamp": "node scripts/stamp.mjs",
+    "check": "node --check bridge.mjs && node --check recorder.mjs && node --check setup.mjs && node scripts/stamp.mjs --check",
+    "test": "npm run check && node test/setup-check.mjs && node test/first-run.mjs && node test/run.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.63.0"
+  }
+}
