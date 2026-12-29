@@ -6,11 +6,11 @@
 **All your Claude Code chats on one screen, sorted by what needs you. Answer them from your Mac or your
 phone, and keep every new idea in one place.**
 
-![The desk: chats in areas, the ones that need you on top](docs/desk.png)
+![Workdesk with made-up chats: the chats that need you on top, a chat asking you to choose, a chat asking for your OK, and an idea saved to the ideas pad](docs/demo.gif)
 
 ## Why I built this
 
-I'm Ruchith, one of the founders of [ApplyRyt](https://applyryt.com/?utm_source=github&utm_medium=readme&utm_campaign=workdesk&utm_content=story).
+I'm Ruchith, co-founder and CTO of [ApplyRyt](https://applyryt.com/?utm_source=github&utm_medium=readme&utm_campaign=workdesk&utm_content=story).
 We apply to jobs for job seekers: only jobs they qualify for, each with a resume built for that job.
 
 As a founder, I do many things at the same time. On a normal day I have Claude Code chats going for our
@@ -25,7 +25,7 @@ So I built Workdesk for myself:
 - I can see which chats need me and answer them from my phone, wherever I am, as long as my Mac is on with the desk open.
 
 Now I get more done in a day, and my main work still gets done first. It works for me, so we're sharing it
-free. I hope it helps you too.
+free. I hope it helps you too. If it does, a star here on GitHub helps other people find it.
 
 Ruchith
 
@@ -41,7 +41,8 @@ Workdesk runs on your Mac. It is free and open source (MIT).
   when Claude asks to run a step.
 - **Chats stay ready.** Workdesk keeps a few chats running in the background, so your reply starts fast.
   You pick how many (each takes some memory).
-- **Ideas pad and plans.** Say or type an idea; it lands on a card in the right area.
+- **Ideas pad and calendar.** Say or type an idea while you work. It's saved as one card, exactly as you said it.
+  Later, give it an area, start a chat from it, or plan it on the calendar.
 - **Talk instead of type** (optional; uses Whisper on your Mac if you have it).
 - **Your phone** (optional, off until you turn it on). See your chats and answer them from your phone.
 
@@ -53,7 +54,7 @@ Workdesk runs on your Mac. It is free and open source (MIT).
 | --- | --- |
 | ![The first-run questions](docs/setup.png) | ![The desk on a phone](docs/phone.png) |
 
-*All pictures use made-up chats from a pretend candle shop.*
+*The demo and all pictures use made-up chats from a pretend candle shop.*
 
 ## Install
 
@@ -132,8 +133,8 @@ delete that folder. Delete the Workdesk page (and app) in Claude.
 
 ## Who made this
 
-Ruchith at [ApplyRyt](https://applyryt.com/?utm_source=github&utm_medium=readme&utm_campaign=workdesk&utm_content=footer),
-built for running many Claude Code chats a day, and shared free.
+Ruchith, co-founder and CTO of [ApplyRyt](https://applyryt.com/?utm_source=github&utm_medium=readme&utm_campaign=workdesk&utm_content=footer).
+Built for running many Claude Code chats a day, and shared free.
 
 Workdesk is not made by, or affiliated with, Anthropic. Claude and Claude Code are Anthropic's products.
 
